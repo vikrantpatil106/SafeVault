@@ -1,0 +1,19 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+
+## Secrets – NEVER commit these
+appsettings.Development.json
+secrets.json
+*.pfx
+*.pem
+
+## OS
+.DS_Store
+Thumbs.db
